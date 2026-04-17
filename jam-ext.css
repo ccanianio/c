@@ -1,0 +1,78 @@
+body {
+  margin: 0;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  /* background aesthetic */
+  background: linear-gradient(135deg, #f7cac9, #92a8d1, #cdb4db);
+  background-size: 400% 400%;
+  animation: bgMove 10s ease infinite;
+
+  font-family: 'Fredoka', sans-serif;
+}
+
+/* animasi background */
+@keyframes bgMove {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+/* container glassmorphism */
+.container {
+  backdrop-filter: blur(15px);
+  background: rgba(255, 255, 255, 0.15);
+  border-radius: 25px;
+  padding: 40px 60px;
+  text-align: center;
+
+  /* glow soft */
+  box-shadow:
+    0 0 20px rgba(255, 182, 193, 0.6),
+    0 0 40px rgba(146, 168, 209, 0.6);
+
+  border: 1px solid rgba(255,255,255,0.3);
+}
+
+/* tanggal */
+#tanggal {
+  color: #ffffff;
+  font-size: 22px;
+  margin-bottom: 15px;
+
+  /* glow lembut */
+  text-shadow: 0 0 8px rgba(255,255,255,0.7);
+}
+
+/* jam utama */
+#jam {
+  font-size: 60px;
+  font-weight: 600;
+  letter-spacing: 5px;
+  
+  /* gradient text */
+  background: linear-gradient(90deg, #f7cac9, #cd8ce0);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  -webkit-text-stroke: 1px rgba(255, 242, 205, 0.5);
+
+  /* glow */
+  text-shadow:
+    0 0 10px rgba(255, 192, 203, 0.6)
+    0 0 20px rgba(146, 168, 209, 0.5)
+}
+
+
+/* tambahan cute effect (hover dikit) */
+.container:hover {
+  transform: scale(1.03);
+  transition: 0.3s;
+}
+
+@keyframes blink {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0; }
+}
+
